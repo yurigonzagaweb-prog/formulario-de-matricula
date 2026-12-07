@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    /*brand-color*/
+    --brand-light: #F67841;
+    --brand-mid: #F3541C;
+    --brand-dark: #E43A12;
+
+    /*text-color*/
+    --text-primary: #292524;
+    --text-secondary: #57534E;
+    --text-tertiary: #8F8881;
+    --text-highlight: #E43A12;
+
+    /*surface-color*/
+    --surface-primary: #FFFFFF;
+    --surface-secondary: #FEE7D6;
+    --surface-disabled: #E7E5E4;
+
+    /*stroke-color*/
+    --stroke-default: #D6D3D1;
+    --stroke-highlight: #F3541C;
+
+    /*semantic-color*/
+    --semantic-error: #DC2626;
+
+    /*font*/
+    --font-family: "Poppins", sans-serif;
+    --h1: 600 1.5rem/1.25 var(--font-family);
+    --h2: 600 1rem/1.25 var(--font-family);
+    --text: 400 1rem/1.5 var(--font-family);
+    --text-sm: 400 0.875rem/1.4 var(--font-family);
+
+
+}
+
+
+body {
+    overflow: hidden;
+}
