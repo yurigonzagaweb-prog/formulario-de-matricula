@@ -1,5 +1,7 @@
 @import url(droparea.css);
 @import url(address.css);
+@import url(guardian.css);
+
 
 input, select, textarea {
     appearance: none;
@@ -29,6 +31,9 @@ textarea:focus {
     
     
 }
+
+
+
 input[type="date"] {
     position: relative;
 
@@ -63,4 +68,16 @@ select:focus {
     no-repeat calc(100% - 1rem) ;
     
 }
+
+& + small {
+    color: #78716C;
+    font: var(--text-sm);
+
+    display: inline-block;
+    margin-top: .25rem;
+
+
+}
+
+
 

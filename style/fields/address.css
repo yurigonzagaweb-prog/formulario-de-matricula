@@ -5,15 +5,21 @@
     gap: 1.25rem;
 
 
-    #street, 
-    #city,
-    #state {
-        color: var(--text-tertiary);
-        background-color: var(--surface-disabled);
-    }
+   .input-wrapper:has(input:disabled) {
+        opacity: .5;
+        color: var(--text-primary);
+
+        input {
+            border: 1px solid var(--stroke-default);
+            background-color: var(--surface-disabled);
+        
+            
+        }
+        
+        
+    } 
+      
 }
 
-.address {
-    margin-bottom: 3rem;
-}
+
 

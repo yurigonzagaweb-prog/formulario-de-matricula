@@ -55,3 +55,8 @@ h1, h2 {
 img {
     max-width: 100%;
 }
+
+fieldset + fieldset {
+    margin-bottom: 3rem;
+}
+
