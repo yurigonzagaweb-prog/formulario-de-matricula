@@ -1,0 +1,19 @@
+.flex {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    
+    gap: 1.25rem;
+
+
+    #street, 
+    #city,
+    #state {
+        color: var(--text-tertiary);
+        background-color: var(--surface-disabled);
+    }
+}
+
+.address {
+    margin-bottom: 3rem;
+}
+
