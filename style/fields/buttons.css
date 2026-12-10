@@ -1,0 +1,42 @@
+button {
+    all: unset;
+    padding: .75rem 1.5rem;
+    font-weight: 500;
+    
+    
+    border-radius: .5rem;
+    cursor: pointer;
+
+    &.btn-primary {
+        color: #ffffff;
+        
+        background-color: var(--brand-dark);
+
+        &:hover,
+        &:focus {
+            background-color: var(--brand-mid);
+        }
+    }
+    
+    &.btn-secundary {
+        border: 1px solid var(--text-highlight);
+        color: var(--text-highlight);
+
+        &:hover,
+        &:focus {
+            border: .125rem solid var(--stroke-highlight);
+            outline: .25rem solid var(--surface-secondary);
+
+        }
+
+    }
+    
+}
+
+.action-wrapper {
+    margin: 3rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+}
+
