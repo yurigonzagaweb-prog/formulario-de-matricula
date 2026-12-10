@@ -2,6 +2,9 @@ button {
     all: unset;
     padding: .75rem 1.5rem;
     font-weight: 500;
+
+    border: 2px solid transparent;
+    outline: 1px solid var(--text-highlight);
     
     
     border-radius: .5rem;
