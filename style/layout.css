@@ -72,15 +72,18 @@ aside {
 @media (width < 80em) {
 
     #app {
-        display: block;
-        grid-template-columns: 1, 1fr;
+        display: flex;
+        flex-direction: column;
+        
 
         width: auto;
+        height: auto;
         overflow: auto;
-       
         
         
     }
+
+
     main {
         overflow: auto;
         padding: 1.5rem;
@@ -111,6 +114,26 @@ aside {
         }
     }
 
-  
+    aside {
+        order: -1;
+        background-color: var(--surface-secondary);
+        
+        padding: 4.25rem 1.5rem;
+        
+        
 
+
+        & .aside-container {
+            
+            width: auto;
+
+             & img {
+                display: block;
+                margin-inline: auto;
+                
+            }   
+            
+            
+        }
+    }
 }
