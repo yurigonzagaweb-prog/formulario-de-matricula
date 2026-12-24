@@ -9,7 +9,7 @@ Projeto criado para praticar a estruturação de páginas web, estilização com
 ## 🚀 Tecnologias
 
 - HTML5
-- CSS3
+- CSS5
 
 ## 🔗 Acesse o projeto
 
