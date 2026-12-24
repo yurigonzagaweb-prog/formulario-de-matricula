@@ -56,5 +56,10 @@ img {
     max-width: 100%;
 }
 
+@media (width < 80em) {
+    body {
+        overflow: auto;
 
+    }
+}
 
